@@ -16,6 +16,7 @@
  */
 const ALLOWED_ORIGINS = [
   "https://x25100858-tobeumunna.github.io",
+  "https://tobeumunna.github.io",
   "http://localhost:8765",
   "http://127.0.0.1:8765",
 ];
