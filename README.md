@@ -1,6 +1,6 @@
 # River Watch
 
-Decision support for a (fictional) flood response team covering eight Irish towns. Live page: https://x25100858-tobeumunna.github.io/riverwatch/
+Decision support for a (fictional) flood response team covering eight Irish towns. Live page: https://tobeumunna.github.io/riverwatch-project/
 
 **AI can make mistakes; a person makes the final decision.**
 
