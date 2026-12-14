@@ -13,7 +13,7 @@ Decision support for a (fictional) flood response team covering eight Irish town
 
 - `worker/worker.js`: Cloudflare Worker that holds the Groq key as an encrypted Cloudflare secret (`GROQ_API_KEY`) and relays questions from this page only (origin check, fixed model, size caps). Visitors need no key. The settings box still lets anyone use their own key instead.
 
-I designed the logic, chose the data and tested the results; I used Claude as a coding assistant.
+I designed the logic, chose the data and tested the results. I used Claude as a coding assistant.
 
 No API key is stored anywhere in this repository or the page.
 
